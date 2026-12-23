@@ -240,17 +240,6 @@
 		margin-bottom: 2.65rem;
 	}
 
-	.note-header::after {
-		content: '';
-		display: block;
-		width: 2.6rem;
-		height: 2px;
-		margin-top: 1.85rem;
-		background: var(--accent);
-		border-radius: 99px;
-		opacity: 0.85;
-	}
-
 	.note-kicker {
 		display: flex;
 		flex-wrap: wrap;
@@ -593,10 +582,6 @@
 
 		.note-header {
 			margin-bottom: 1.75rem;
-		}
-
-		.note-header::after {
-			margin-top: 1.45rem;
 		}
 
 		.note-layout {
