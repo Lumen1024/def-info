@@ -9,6 +9,9 @@
 	},
 	"scripts": {
 		"content": "node scripts/build-content.mjs",
+		"obsidian:sync": "node scripts/obsidian-sync.mjs",
+		"obsidian:dev": "node scripts/obsidian-sync.mjs --dev",
+		"obsidian:publish": "node scripts/obsidian-sync.mjs --publish",
 		"dev": "npm run content && vite dev",
 		"build": "npm run content && vite build",
 		"preview": "vite preview",
