@@ -514,8 +514,9 @@
 	}
 
 	.note-link.is-active {
+		/* Selection is shown by colour, background and rule — never by weight:
+		   a heavier glyph can wrap a one-line title inside the narrow sidebar. */
 		color: var(--accent-strong);
-		font-weight: 650;
 		background: var(--accent-soft);
 		border-left-color: var(--accent);
 	}
